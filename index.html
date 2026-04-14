@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snaekers Pro</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/logo.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo1.jpeg" alt="Logo de la boutique">Snaekers Pro
+            </div>
+            <button class="menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#shop" class="nav-link active">Boutique</a>
+                <a href="#sport" class="nav-link">Chaussures</a>
+                <a href="#luxury" class="nav-link">Chaussures de Luxe</a>
+                <a href="#sandal" class="nav-link">Sandales</a>
+                <a href="#accessory" class="nav-link">Accessoires</a>
+                <a href="#dressing" class="nav-link">Vêtements</a>
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-icons">
+                <a href="#" class="wishlist-icon" aria-label="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="count-badge">0</span>
+                </a>
+                <a href="#" class="cart-icon" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="count-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div class="top-strip">
+        <i class="fas fa-truck"></i> Livraison rapide pour toute commande et gratuite pour les commandes de plus de 40 000 FCFA!
+    </div>
+        <section id="shop" class="shop-section">
+            <div class="flash-sale">
+                <i class="fas fa-bolt"></i> Fin de la promotion dans : <strong id="saleTimer">23:59:59</strong>
+            </div>
+            <div class="section-title">
+                <h2>Promotion 😵🥳</h2>
+                <h2>Faites des achats d'un montant supérieur à 50 000 F CFA pour en profiter</h2>
+                <p>Profitez-en avant la fin de la promotion</p>
+            </div>
+            <div class="cube">
+            <div class="face front"><img src="images/logo1.jpeg" alt=""></div>
+            <div class="face back"><img src="https://tse1.mm.bing.net/th/id/OIP.g39QW2gSdbJYgE2C5QZlyQHaFP?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div>
+            <div class="face right"><img src="https://th.bing.com/th/id/R.dadcd2f7ce3d82d9d6449f14a0c874e2?rik=o1c8qAc9BHi3WA&riu=http%3a%2f%2fsneakerbardetroit.com%2fwp-content%2fuploads%2f2015%2f03%2fnike-air-force-1-low-solar-red-1.jpg&ehk=g9T49ZEcpT%2byvBQ%2bEIO3FTSf2YM22ecQwGRHys6f3Pg%3d&risl=&pid=ImgRaw&r=0" alt=""></div>
+            <div class="face left"><img src="https://tse1.mm.bing.net/th/id/OIP.DpUqGRDofOLEVv8CkOt9WgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div>
+            <div class="face top"><img src="https://tse3.mm.bing.net/th/id/OIP.rynJrKXIAVpt4hY54ieHXAHaJR?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div>
+            <div class="face bottom"><img src="https://uncrate.com/assets_c/2023/06/asics-gel-nyc-black-1-thumb-960xauto-161378.jpg" alt=""></div>
+        </div> 
+            <div class="shop-tools">
+                <input id="searchInput" type="text"  placeholder="Rechercher des produits...">
+                <select id="categoryFilter" title="Categories de produits">
+                    <option value="all">Toutes les catégories</option>
+                    <option value="sport">Sport</option>
+                    <option value="luxury">Luxe</option>
+                    <option value="sandal">Sandales</option>
+                    <option value="accessory">Accessoires</option>
+                    <option value="dressing">Vêtements</option>
+                </select>
+                <select id="sortPrice" title="Trier les produits par prix">
+                    <option value="default">Trier par</option>
+                    <option value="low">Prix: Croissant</option>
+                    <option value="high">Prix: Décroissant</option>
+                </select>
+                <select id="currencySelect" title="Devise">
+                    <option value="EUR">€ Euro</option>
+                    <option value="XOF">₣ Franc CFA</option>
+                    <option value="USD">$ Dollar</option>
+                </select>
+            </div>    
+            <div class="section-title">
+                <h2>Produits en vedette</h2>
+                <p>Trouvez votre bonheur à chaque instant chez Snaekers Pro!</p>
+            </div>
+            <div class="products-grid" id="shopGrid">
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Rouge:#dc2743,Bleu:#1877f2,Noir:#2c3e50,Blanc:#ecf0f1" data-color-stock="Rouge:100,Bleu:200,Noir:300,Blanc:120" data-images='{"rouge":"https://www.sneakereu.com/wp-content/uploads/2024/01/New-Balance-Washed-Burgundy-Red-SKU-U9060VNA2.webp","bleu":"https://newbalance.cr/cdn/shop/files/U740ST2-1_vwp0zq.jpg?v=1738260271&width=720","noir":"https://tse1.mm.bing.net/th/id/OIP.g39QW2gSdbJYgE2C5QZlyQHaFP?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://www.impactshoes.com/sites/default/files/styles/zoom_fiche_produit/public/new-balance-530-blanc-vert01.jpg"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.g39QW2gSdbJYgE2C5QZlyQHaFP?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sport">
+                    <span class="tag"><u>Nouveau</u></span>
+                    <h3>New Balance</h3>
+                    <p class="price">30,48€</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="Sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="Sport" title="Ajouter au panier">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="21.3414" data-discount="0" data-colors="Rouge:#dc2743, Bleu:#1877f2, Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Rouge:150, Bleu:100, Noir:300, Blanc:120" data-images='{"rouge":"https://th.bing.com/th/id/R.dadcd2f7ce3d82d9d6449f14a0c874e2?rik=o1c8qAc9BHi3WA&riu=http%3a%2f%2fsneakerbardetroit.com%2fwp-content%2fuploads%2f2015%2f03%2fnike-air-force-1-low-solar-red-1.jpg&ehk=g9T49ZEcpT%2byvBQ%2bEIO3FTSf2YM22ecQwGRHys6f3Pg%3d&risl=&pid=ImgRaw&r=0","bleu":"https://www.sneakerstyle.fr/wp-content/uploads/2022/11/nike-air-force-1-low-retro-color-of-the-month-university-blue-DM0576-400.jpg","noir":"https://tse1.mm.bing.net/th/id/OIP.ox2iELqYVlztUdOicrFulwHaFP?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://tse4.mm.bing.net/th/id/OIP.iVXg8ZtBnjdRnz1an2fENgHaFP?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.ox2iELqYVlztUdOicrFulwHaFP?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Air Force 1">
+                    <span class="tag"><u>Nouveau</u></span>
+                    <h3>Air Force 1</h3>
+                    <p class="price">21,34€</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="Nike Air Max" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="Nike Air Max">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="38.11" data-discount="0" data-colors="Rouge:#dc2743,Bleu:#1877f2, Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Rouge:150, Bleu:100, Noir:300, Blanc:120" data-images='{"rouge":"https://sneakerbardetroit.com/wp-content/uploads/2023/12/adidas-Superstar-Better-Scarlet.jpeg","bleu":"https://assets.adidas.com/images/w_1880,f_auto,q_auto/2ba4c05beaaf4a76a980444c85adf83d_9366/JI0145_01_00_standard.jpg","noir":"https://assets.adidas.com/images/w_1880,f_auto,q_auto/bd8f7ae244774097a60bab0300bea8de_9366/EF5394_01_standard.jpg","blanc":"https://tse1.mm.bing.net/th/id/OIP.DpUqGRDofOLEVv8CkOt9WgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.DpUqGRDofOLEVv8CkOt9WgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Adidas Superstar">
+                    <span class="tag">Nouveau</span>
+                    <h3>Adidas Superstar</h3>
+                    <p class="price">38,11€</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="Adidas Superstar" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="Adidas Superstar">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessory" data-price="30.488" data-discount="0" data-colors="Rouge:#dc2743,Bleu:#1877f2, Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Rouge:100, Bleu:200, Noir:300, Blanc:120" data-images='{"rouge":"https://assets.vans.eu/images/t_img/c_fill,g_center,f_auto,h_815,w_652,e_unsharp_mask:100/dpr_2.0/v1730392664/VN000D75BOP-HERO/Knu-Skool-Shoes.png","bleu":"https://tse1.mm.bing.net/th/id/OIP.YVtG1AdkRKLWQVXSC_AMnQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://www.sneakers4u.nl/img/images/2023/02/02/VN0009QC6BT-HERO.jpg","blanc":"https://tse3.mm.bing.net/th/id/OIP.rynJrKXIAVpt4hY54ieHXAHaJR?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.rynJrKXIAVpt4hY54ieHXAHaJR?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Vans">
+                    <span class="tag">Nouveau</span>
+                    <h3>Vans</h3>
+                    <p class="price">30,48€</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="Puma RS-X" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="Puma RS-X">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="dressing" data-price="30.488" data-discount="0" data-colors="Rouge:#dc2743,Bleu:#1877f2, Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Rouge:100, Bleu:200, Noir:300, Blanc:120" data-images='{"rouge":"https://images.asics.com/is/image/asics/1041A361_964_SR_RT_GLB?$sfcc-product$","bleu":"https://tse2.mm.bing.net/th/id/OIP.R8m5gcC5bytoJgX3pfPuLQHaI5?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://uncrate.com/assets_c/2023/06/asics-gel-nyc-black-1-thumb-960xauto-161378.jpg","blanc":"https://tse1.mm.bing.net/th/id/OIP.xOvZ9OLnOaiM6_EFVh716wHaFw?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://uncrate.com/assets_c/2023/06/asics-gel-nyc-black-1-thumb-960xauto-161378.jpg" alt="ASICS">
+                    <span class="tag">Nouveau</span>
+                    <h3>ASICS</h3>
+                    <p class="price">30,48€</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="Puma RS-X" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="Puma RS-X">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="sport" class="section sport">
+            <div class="section-title">
+                <h2>Chaussures</h2>
+                <p>Découvrez notre collection de chaussures de sport pour tous les athlètes!</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card" data-category="sport" data-price="21.3414" data-discount="0" data-colors="Noir:#2c3e50, Blanc:#ecf0f1, Jaune:#d4af37, Doré:gold" data-color-stock="Noir:300, Blanc:120, Jaune:600, Doré:800" data-images='{"noir":"https://i.pinimg.com/736x/eb/37/84/eb37848c48e2028d3453c3b62ea9ae3e.jpg","blanc":"https://assets.adidas.com/images/w_940,f_auto,q_auto/b19389122c51434eb5bea8bf0117da35_9366/B75806_07_standard.jpg","jaune":"https://media.sivasdescalzo.com/media/catalog/product/I/E/IE9165_sivasdescalzo-adidas-SAMBA_LT-1716473590-1.jpg?width=1920","doré":"https://tse3.mm.bing.net/th/id/OIP.UVZkFn22GB7kEUBigMbPIgHaIr?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://i.pinimg.com/736x/eb/37/84/eb37848c48e2028d3453c3b62ea9ae3e.jpg" alt="Adidas Samba Og">
+                    <span class="tag">Nouveau</span>
+                    <h3>Adidas Samba Og</h3>
+                    <p class="price">21.34€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Marron:#e72c, Noir:#2c3e50" data-color-stock="Marron:150, Noir:300" data-images='{"marron":"https://images.tcdn.com.br/img/img_prod/1299167/tenis_vans_hylane_nineties_1723_2_23bdf5269d9f5376d7a1fa68c083fa1f.jpg","noir":"https://tse1.explicit.bing.net/th/id/OIP.XthHancOzKGMELot69Q7QQHaJ3?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://images.tcdn.com.br/img/img_prod/1299167/tenis_vans_hylane_nineties_1723_2_23bdf5269d9f5376d7a1fa68c083fa1f.jpg" alt="Reebok Instapump">
+                    <span class="tag">Nouveau</span>
+                    <h3>Vans</h3>
+                    <p class="price">30.48€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Rose:#e74c9c, Blanc:#ecf0f1, Noir:#2c3e60" data-color-stock="Rose:100, Blanc:120, Noir:90" data-images='{"rose":"https://tse3.mm.bing.net/th/id/OIP.J_lgUUsGomp_E0jCgL_xVwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://akn-barcin.a-cdn.akinoncloud.com/products/2025/04/25/2289352/73eb5ed2-ac50-4a93-bb28-bcc3aa1a97a4.jpg","noir":"https://th.bing.com/th/id/R.80abbdf2e8a6d85e1f35920b8a12498c?rik=%2bHqmQKWOlCCyoA&riu=http%3a%2f%2fwww.dtlr.com%2fcdn%2fshop%2ffiles%2fnike_HJ5228_20007_M036_1200x1200.jpg%3fv%3d1744121439&ehk=0GflS%2fTpAyfwRFYyl6tHoUkBQMkwrIWPL%2bvnILsSwWc%3d&risl=&pid=ImgRaw&r=0"}'>
+                    <img src="https://akn-barcin.a-cdn.akinoncloud.com/products/2025/04/25/2289352/73eb5ed2-ac50-4a93-bb28-bcc3aa1a97a4.jpg" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Zoom Air Vomero 5</h3>
+                    <p class="price">30,48€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Rose:#e74c9c, Blanc:#ecf0f1, Gris:#666" data-color-stock="Rose:100, Blanc:120, Gris:90" data-images='{"rose":"https://media.sivasdescalzo.com/media/catalog/product/F/J/FJ2028-600_sivasdescalzo-Nike-W_ZOOM_VOMERO_5-1739271766-2.jpg?width=2048","blanc":"https://images.stockx.com/images/Nike-Zoom-Vomero-5-520-Pack-Ocean-Bliss-2.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1683800733?height=78&width=78","gris":"https://tse1.mm.bing.net/th/id/OIP.G83j2LvUGsVHYAEgE-F4MQHaE1?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.G83j2LvUGsVHYAEgE-F4MQHaE1?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Zoom Vomero 5</h3>
+                    <p class="price">30,48€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="22.866" data-discount="0" data-colors="Noir:#2c3e60" data-color-stock="Noir:200" data-images='{"noir":"https://tse1.mm.bing.net/th/id/OIP.2sn4StnsZRXVKLxqiSK5XgHaJQ?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.2sn4StnsZRXVKLxqiSK5XgHaJQ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Air Max Plus</h3>
+                    <p class="price">22.86€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="27.439" data-discount="0" data-colors="Gris_Orange:#666" data-color-stock="Gris_Orange:300" data-images='{"gris_orange":"https://s1.dswcdn.com/uploads/Nike_Air_Max_Shoes/Air_Max_87/Air_Max_1/HUF_x_Nike_Air_Max_1_SP_Brilliant_Orange_Medium_Grey_Gunsmoke_HF3713-001_P5.JPG"}'>
+                    <img src="https://s1.dswcdn.com/uploads/Nike_Air_Max_Shoes/Air_Max_87/Air_Max_1/HUF_x_Nike_Air_Max_1_SP_Brilliant_Orange_Medium_Grey_Gunsmoke_HF3713-001_P5.JPG" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Air Max 1 SP</h3>
+                    <p class="price">27,43€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Argenté:silver, Rose_Argenté:#e74c7c" data-color-stock="Argenté:150, Rose_argenté:120" data-images='{"argenté":"https://mall.iopenmall.tw/website/uploads_product/website_37067/P3706708133692_SPEC_0_0.jpg","rose_argenté":"https://tse1.mm.bing.net/th/id/OIP.1_8L5uK2CfdoKmAtBiz7fwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://mall.iopenmall.tw/website/uploads_product/website_37067/P3706708133692_SPEC_0_0.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike P-6000 Metallic Silver</h3>
+                    <p class="price">30,48€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Maron:#e72c" data-color-stock="Maron:150" data-images='{"maron":"https://sneakerbardetroit.com/wp-content/uploads/2023/02/Aime-Leon-Dore-New-Balance-550-Brown-Suede.jpg"}'>
+                    <img src="https://i.ebayimg.com/images/g/ISkAAOSwrO1nyw7g/s-l960.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>New Balance 550</h3>
+                    <p class="price">30,48€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="68.598" data-discount="0" data-colors="Orange:#e72c" data-color-stock="Orange:150" data-images='{"orange":"https://a.1stdibscdn.com/rick-owens-fw22-strobe-vintage-vans-sneaker-low-size-44-for-sale/v_30782/v_172136921665188724556/v_17213692_1665188725654_bg_processed.jpg?width=768"}'>
+                    <img src="https://a.1stdibscdn.com/rick-owens-fw22-strobe-vintage-vans-sneaker-low-size-44-for-sale/v_30782/v_172136921665188724556/v_17213692_1665188725654_bg_processed.jpg?width=768" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>Rick Owens Strobe Vintage Low</h3>
+                    <p class="price">68,59€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="25.914" data-discount="0" data-colors="Bleu:#1877f2" data-color-stock="Bleu:160" data-images='{"bleu":"https://tse4.mm.bing.net/th/id/OIP.WU2zwOWXPIZ1GwCGrvuBjgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://i.ebayimg.com/images/g/ISkAAOSwrO1nyw7g/s-l960.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>New Balance 740v2</h3>
+                    <p class="price">25,91€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="28.964" data-discount="0" data-colors="Brun:#e74c, Gris:#2c3e60" data-color-stock="Brun:160, Gris:100" data-images='{"brun":"https://cdn.sanity.io/images/c1chvb1i/production/9155b6b531baa6edd5ff2db505bc9f71d32ae4a1-2000x1334.jpg/noobs-1.jpg?w=1600","gris":"https://sneakernews.com/wp-content/uploads/2024/10/new-balance-9060-shadow-grey-u9060zgb-3.jpg?w=1200"}'>
+                    <img src="https://cdn.sanity.io/images/c1chvb1i/production/9155b6b531baa6edd5ff2db505bc9f71d32ae4a1-2000x1334.jpg/noobs-1.jpg?w=1600" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>New Balance 9060</h3>
+                    <p class="price">28,96€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="28.964" data-discount="0" data-colors="Rose:#e74c7c" data-color-stock="Rose:260" data-images='{"rose":"https://www.sneakerfiles.com/wp-content/uploads/2024/05/jack-harlow-new-balance-1906R-2024-1024x922.jpg"}'>
+                    <img src="https://sneakerbardetroit.com/wp-content/uploads/2024/10/Jack-Harlow-New-Balance-1906R-Rose-Runner-M1906RJH-1.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>New Balance 190R</h3>
+                    <p class="price">28,96€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="99.085" data-discount="0" data-colors="Multicolor1:#2498db, Multicolor2:#2498db" data-color-stock="Multicolor1:160, Multicolor2:260" data-images='{"multicolor1":"https://tse3.mm.bing.net/th/id/OIP.jT5SATX6gK0rTVyEB28-XAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3","multicolor2":"https://media-photos.depop.com/b1/44669068/1830283066_2c5f8ded4bad4810935dd762475c5a26/P0.jpg"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.jT5SATX6gK0rTVyEB28-XAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>Balanciaga Runner</h3>
+                    <p class="price">99,08€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="24.391" data-discount="0" data-colors="Bluga:#2c3e60" data-color-stock="Bluga:260" data-images='{"bluga":"https://cdn.flightclub.com/TEMPLATE/341927/1.jpg"}'>
+                    <img src="https://cdn.flightclub.com/TEMPLATE/341927/1.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>Adidas Yeezy</h3>
+                    <p class="price">24,39€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Blanc:#ecf0f1, Noir:#2c3e60" data-color-stock="Blanc:120, Noir:160" data-images='{"blanc":"https://image.807garage.com/content/uploads/2024/9/puma-speedcat-og-leather-white-black-1.jpg","noir":"https://cdn-images.farfetch-contents.com/31/86/78/45/31867845_61422241_1000.jpg"}'>
+                    <img src="https://image.807garage.com/content/uploads/2024/9/puma-speedcat-og-leather-white-black-1.jpg" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Puma SpeedCat OG</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="30.488" data-discount="0" data-colors="Blanc:#ecf0f1, Noir:#2c3e60, Rose:#e74c7c, Bleu:#1877f2" data-color-stock="Blanc:120, Noir:260, Rose:100, Bleu:150" data-images='{"blanc":"https://tse1.mm.bing.net/th/id/OIP.kPymq8iCDHMSOwTeK6JdwAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://images.stockx.com/images/ASICS-Gel-1130-Black-Pure-Silver-Product.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1692652189","rose":"https://img01.ztat.net/article/spp-media-p1/6efcee3e2d3a4d7783daf3653217281d/0c8301dc48d74c3f935b416c728711e4.jpg?imwidth=762&filter=packshot","bleu":"https://tse3.mm.bing.net/th/id/OIP.0Ke_CMY5NWiFSMPJA4B-DQHaIz?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://images.stockx.com/images/ASICS-Gel-1130-Black-Pure-Silver-Product.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1692652189" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>ASICS Gel-1130</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="39.634" data-discount="0" data-colors="Blanc:#ecf0f1, Noir:#2c3e60, Rose:#e74c7c, Gris:silver" data-color-stock="Blanc:120, Noir:160, Rose:150, Gris:100" data-images='{"blanc":"https://s7d4.scene7.com/is/image/WolverineWorldWide/S70805-1_1?$dw-pdp-primary$","noir":"https://tse3.mm.bing.net/th/id/OIP.kx3456X6kupVwGX_gVrTLgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","rose":"https://media.sivasdescalzo.com/media/catalog/product/S/7/S70966-3_sivasdescalzo-Saucony-PROGRID_TRIUMPH_4-1759230465-1.jpg","gris":"https://tse3.mm.bing.net/th/id/OIP.QVQ6xIVpJVWVH-3RytkXqAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://s7d4.scene7.com/is/image/WolverineWorldWide/S70805-1_1?$dw-pdp-primary$" alt="Asics Gel-Kayano">
+                    <span class="tag">Nouveau</span>
+                    <h3>Saucony Progrid Triumph 4</h3>
+                    <p class="price">39,63€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sport" data-price="60.976" data-discount="0" data-colors="Jaune_Argenté:gold, Rose_Argenté:#e74c7c" data-color-stock="Jaune_Argenté:130, Rose_argenté:120" data-images='{"jaune_argenté":"https://www.mytheresa.com/media/1094/1238/100/59/P00934355.jpg","rose_argenté":"https://tse3.mm.bing.net/th/id/OIP.IxFjGrwEHSL1Hc6oHjLFqAHaDe?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://www.mytheresa.com/media/1094/1238/100/59/P00934355.jpg" alt="Under Armour HOVR">
+                    <span class="tag">Nouveau</span>
+                    <h3>Bottega Veneta Orbit</h3>
+                    <p class="price">60,98€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sport" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sport">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="luxury" class="section luxury">
+            <div class="section-title">
+                <h2>Chaussures de Luxe</h2>
+                <p>Explorez notre sélection de chaussures de luxe pour un style inégalé!</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card" data-category="luxury" data-price="28.963" data-discount="0" data-colors="Gris:silver" data-color-stock="Gris:150" data-images='{"gris":"https://sneakerbardetroit.com/wp-content/uploads/2024/11/Air-Jordan-1-Low-Cool-Grey-HF3148-011.jpg"}'>
+                    <img src="https://sneakerbardetroit.com/wp-content/uploads/2024/11/Air-Jordan-1-Low-Cool-Grey-HF3148-011.jpg" alt="Nike Air Max">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Air Jordan 1 Low</h3>
+                    <p class="price">28,96€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="30.488" data-discount="0" data-colors="Blanc:#ecf0f1" data-color-stock="Blanc:150" data-images='{"blanc":"https://tse1.mm.bing.net/th/id/OIP.uvTFLDqrl0iSXCDf1XRRpAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.uvTFLDqrl0iSXCDf1XRRpAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Nike Air Max">
+                    <span class="tag">Nouveau</span>
+                    <h3>Jordan Brand</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="30.488" data-discount="0" data-colors="Orange:#e74c3c, Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Orange:250, Noir:130, Blanc:120" data-images='{"orange":"https://sneakernews.com/wp-content/uploads/2024/03/nocta-hot-step-2-orange.jpg","noir":"https://media.sivasdescalzo.com/media/catalog/product/D/Z/DZ7293-001_sivasdescalzo-Nike-NOCTA_Hot_Step_2_x_Drake-1727436943-1.jpg","blanc":"https://static.nike.com/a/images/t_prod_ss/w_960,c_limit,f_auto/312aecb2-6c33-4de6-a414-bd3b5f4ac04f/nocta-hot-step-2-white-dz7293-100-release-date.jpg"}'>
+                    <img src="https://solesavy.com/wp-content/uploads/2024/04/httpshypebeast.comimage202403noc.jpg" alt="Adidas Yeezy">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Hot Step 2</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="45.731" data-discount="0" data-colors="Noir:#2c3e50, Blanc:#ecf0f1" data-color-stock="Noir:130, Blanc:120" data-images='{"noir":"https://www.sneakerfiles.com/wp-content/uploads/2025/09/converse-shai-001-charm-black-a18977C.jpg","blanc":"https://www.sneakerfiles.com/wp-content/uploads/2025/06/converse-shai-001-masi-blue-a18772c.jpg"}'>
+                    <img src="https://www.sneakerfiles.com/wp-content/uploads/2025/09/converse-shai-001-charm-black-a18977C.jpg" alt="Balenciaga Triple S">
+                    <span class="tag">Nouveau</span>
+                    <h3>Converse SHAI 001</h3>
+                    <p class="price">45,73€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="39.634" data-discount="0" data-colors="Rose:#e74c9c" data-color-stock="Rose:250" data-images='{"rose":"https://www.sneakerfiles.com/wp-content/uploads/2025/02/awake-ny-air-jordan-5-pink-DV4982-600.jpg"}'>
+                    <img src="https://www.sneakerfiles.com/wp-content/uploads/2025/02/awake-ny-air-jordan-5-pink-DV4982-600.jpg" alt="Gucci Rhyton">
+                    <span class="tag">Nouveau</span>
+                    <h3>Air Jordan 5 Awake NY</h3>
+                    <p class="price">39,63€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="45.731" data-discount="0" data-colors="Rouge:#dc2743" data-color-stock="Rouge:150" data-images='{"rouge":"https://www.sneakerfiles.com/wp-content/uploads/2025/04/nike-kd-18-air-bakin-HV1992-600-release-info-1024x725.jpg"}'>
+                    <img src="https://www.sneakerfiles.com/wp-content/uploads/2025/04/nike-kd-18-air-bakin-HV1992-600-release-info-1024x725.jpg" alt="Gucci Rhyton">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike KD 18 Air Bakin</h3>
+                    <p class="price">45,73€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="39.634" data-discount="0" data-colors="Orange:#e74c3c" data-color-stock="Orange:150" data-images='{"orange":"https://www.sneakerfiles.com/wp-content/uploads/2025/06/nike-kobe-6-protro-total-orange-wnba-IH1871-800.jpg"}'>
+                    <img src="https://www.sneakerfiles.com/wp-content/uploads/2025/06/nike-kobe-6-protro-total-orange-wnba-IH1871-800.jpg" alt="Gucci Rhyton">
+                    <span class="tag">Nouveau</span>
+                    <h3>Kobe 6 Protro</h3>
+                    <p class="price">39,63€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="45.731" data-discount="0" data-colors="Orange:#e74c3c" data-color-stock="Orange:250" data-images='{"orange":"https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/8ed684bb-6560-4506-988f-94c3f243ded6/GIANNIS+FREAK+7.png"}'>
+                    <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/8ed684bb-6560-4506-988f-94c3f243ded6/GIANNIS+FREAK+7.png" alt="Gucci Rhyton">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Giannis Freak 7</h3>
+                    <p class="price">45,73€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="luxury" data-price="30.488" data-discount="0" data-colors="Rose:#d4af, Jaune:#d4af37" data-color-stock="Rose:150, Jaune:160" data-images='{"rose":"https://sneakerbardetroit.com/wp-content/uploads/2025/02/NOCTA-Air-Force-1-Pink-Foam-CZ8065-600-1.jpg","jaune":"https://media.sivasdescalzo.com/media/catalog/product/C/Z/CZ8065-800_sivasdescalzo-Nike-AIR_FORCE_1_LOW_SP-1733150967-3.jpg"}'>
+                    <img src="https://media.sivasdescalzo.com/media/catalog/product/C/Z/CZ8065-800_sivasdescalzo-Nike-AIR_FORCE_1_LOW_SP-1733150967-3.jpg" alt="Gucci Rhyton">
+                    <span class="tag">Nouveau</span>
+                    <h3>Nike Air Force 1 (Avec accessoires) </h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="luxury" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="luxury">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="sandal" class="section sandal">
+            <div class="section-title">
+                <h2>Sandales</h2>
+                <p>Découvrez notre collection de sandales pour un style décontracté et élégant!</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card" data-category="sandal" data-price="22.866" data-discount="0" data-colors="Dragonball:#e74c3c, Dragonball2:#9bb8d9, Demonslayer:#9af4c3, Demonslayer2:#39bdf1, Naruto:#076137" data-color-stock="Dragonball:120, Dragonball2:120, Demonslayer:125,Demonslayer2:150, Naruto:120" data-images='{"dragonball":"https://essential-japan.com/wp-content/uploads/2025/02/dbz-crocs-clogs-goku-1-1024x708.webp","dragonball2":"https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2025%2F05%2F21%2Fdragon-ball-z-crocs-classic-clog-frieza-cell-release-4.jpg?q=75&w=800&cbr=1&fit=max","demonslayer":"https://asset.solebox.com/images/f_auto,q_100,d_fallback-sole.png/b_rgb:f8f8f8,c_pad,w_680,h_680/dpr_1.0/02497164_5/crocs-x-demon-slayer-classic-clog-%22shinobu%22-multi-colour-87908-5","demonslayer2":"https://tse3.mm.bing.net/th/id/OIP.u6FfU3LtEPrAgOllAQKz1gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","naruto":"https://tse3.mm.bing.net/th/id/OIP.zo6lttrwZ7b7_W9tNfdhvAHaGJ?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.iXCAjAQAj-FkhQZIivIRYwHaIJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Clarks Desert Boot">
+                    <span class="tag">Nouveau</span>
+                    <h3>Crocs Personnalisés (Animés)</h3>
+                    <p>😱 Trouvez un style unique et authentique</p>
+                    <p class="price">22,87€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="22.866" data-discount="0" data-colors="Cars:#614107, Supernana:#39bdf1, Moana:#ffbd5a" data-color-stock="Cars:125, Supernana:125, Moana:120" data-images='{"cars":"https://tse1.explicit.bing.net/th/id/OIP.sSt413eRtY_3JKprQpJeLwHaFR?rs=1&pid=ImgDetMain&o=7&rm=3","supernana":"https://sneakerbardetroit.com/wp-content/uploads/2025/09/powerpuff-girls-crocs-classic-clog-bubbles-211511-90H-3.webp","moana":"https://sneakernews.com/wp-content/uploads/2025/04/moana-crocs-clog-211195-90H-2.jpg?w=1200"}'>
+                    <img src="https://tse1.explicit.bing.net/th/id/OIP.sSt413eRtY_3JKprQpJeLwHaFR?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Birkenstock Arizona">
+                    <span class="tag">Nouveau</span>
+                    <h3>Crocs Personnalisés (Disney)</h3>
+                    <p class="price">22,87€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="22.866" data-discount="0" data-colors="Spiderman:#dc2743, Minecraft:#076137, Squidgame:#076137, Batman:#111111" data-color-stock="Spiderman:150, Minecraft:130, Squidgame:120, Batman:100" data-images='{"spiderman":"https://tse3.mm.bing.net/th/id/OIP.iXCAjAQAj-FkhQZIivIRYwHaIJ?rs=1&pid=ImgDetMain&o=7&rm=3","minecraft":"https://d18xazalilbrpm.cloudfront.net/media/catalog/product/cache/a79ec3f7a1096baffe71b5bb544d7c70/c/r/cr-210829_90h_alt100.jpg","squidgame":"https://th.bing.com/th/id/OIP.uovYxL80Z2klV5S9tUsGrQHaFL?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3","batman":"https://sneakernews.com/wp-content/uploads/2024/08/batman-batmobile-crocs-gs-210229-001-6_8af312.jpg?w=800"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.iXCAjAQAj-FkhQZIivIRYwHaIJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Teva Hurricane">
+                    <span class="tag">Nouveau</span>
+                    <h3>Crocs Personnalisés (Films)</h3>
+                    <p class="price">22,87€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="30.488" data-discount="0" data-colors="Marron:#5f4620, Noir:#111111" data-color-stock="Marron:250, Bleu:100, Noir:130" data-images='{"marron":"https://tse2.mm.bing.net/th/id/OIP.DGB95_D1ea9m7fRJRzs6swHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog/default/dw665f9cdd/34793/34793.jpg"}'>
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.DGB95_D1ea9m7fRJRzs6swHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chaco Z/1 Classic">
+                    <span class="tag">Nouveau</span>
+                    <h3>BirkenStock Milano Birko Flor</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="30.488" data-discount="0" data-colors="Marron:#5f4620, Noir:#111111, Bleu:#1877f2, Café:#945d0b, Vert:#0b941d, Trellis:#076139" data-color-stock="Marron:150, Noir:130, Bleu:100, Café:125, Vert:120, Trellis:150" data-images='{"marron":"https://tse4.mm.bing.net/th/id/OIP.h7lZgV9D5g3y7z7W_JdhSgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://tse4.mm.bing.net/th/id/OIF.pGELDjaKyIzIndAaat2WCw?rs=1&pid=ImgDetMain&o=7&rm=3","bleu":"https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BBBF_PRD/on/demandware.static/-/Sites-master-catalog/default/dw737d19e4/51753/51753.jpg?sw=1500&sh=1500","café":"https://th.bing.com/th?id=OIF.Vi3Qw%2b4M0LmNVrOFB2dyYw&rs=1&pid=ImgDetMain&o=7&rm=3","vert":"https://rushitaly.com/24881-large_default/sandals-birkenstock-arizona-green-unisex.jpg","trellis":"https://s7d2.scene7.com/is/image/aeo/7413_4690_329_f?$PDP-1910L$"}'>
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.h7lZgV9D5g3y7z7W_JdhSgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chaco Z/1 Classic">
+                    <span class="tag">Nouveau</span>
+                    <h3>BirkenStock Birko Flor</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="30.488" data-discount="0" data-colors="Noir:#111111, Blanc:#ecf0f1, Café:#945d0b, Vert:#0b941d, Trellis:#076139" data-color-stock="Noir:130, Blanc:100, Café:150, Vert:100, Trellis:150" data-images='{"noir":"https://www.crepslocker.com/cdn/shop/files/hermes-paris-chypre-leather-sandal-black-h211865zh01390-side.jpg?v=1692789035","blanc":"https://img.shopstyle-cdn.com/sim/18/7f/187f15aff9f1331023b10680d121535d_best/leather-sandal.jpg","café":"https://th.bing.com/th?id=OIF.Vi3Qw%2b4M0LmNVrOFB2dyYw&rs=1&pid=ImgDetMain&o=7&rm=3","vert":"https://rushitaly.com/24881-large_default/sandals-birkenstock-arizona-green-unisex.jpg","trellis":"https://s7d2.scene7.com/is/image/aeo/7413_4690_329_f?$PDP-1910L$"}'>
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.h7lZgV9D5g3y7z7W_JdhSgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chaco Z/1 Classic">
+                    <span class="tag">Nouveau</span>
+                    <h3>Hermes Oran</h3>
+                    <p class="price">30,49€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article><article class="product-card" data-category="sandal" data-price="33.536" data-discount="0" data-colors="Kaki:#a0850e, Noir:#111111, Café:#945d0b, Gris:#2c3e50" data-color-stock="Kaki:150, Noir:130, Café:120, Gris:150" data-images='{"kaki":"https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog/default/dwe48d5eb5/1025788/1025788_pair.jpg","noir":"https://www.birkenstock.in/cdn/shop/products/59463_sole.jpg?v=1748520461","café":"https://media.endclothing.com/media/f_auto,q_auto:eco,w_1600/prodmedia/media/catalog/product/1/7/17-07-2023-JWx_1026181_m1_1.jpg","gris":"https://i.pinimg.com/originals/e8/e4/b9/e8e4b9ef36b56dc857f3f02138f6ec15.jpg"}'>
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.6hHxEPeohptp9MiHm1pJDgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chaco Z/1 Classic">
+                    <span class="tag">Nouveau</span>
+                    <h3>BirkenStock Boston</h3>
+                    <p class="price">33,54€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="sandal" data-price="13.72" data-discount="0" data-colors="Marron:#5f4620, Noir:#111111, Bleu:#1877f2, Café:#945d0b, Vert:#0b941d, Trellis:#076139" data-color-stock="Marron:250, Noir:130, Bleu:150, Café:125, Vert:120, Trellis:150" data-images='{"marron":"https://www.highsnobiety.com/static-assets/dato/1749240370-crocs-islander-pit-crew-boat-shoe-00.jpg","noir":"https://m.media-amazon.com/images/I/81s2ofLN6XL._AC_SL1500_.jpg","bleu":"","café":"https://th.bing.com/th/id/R.a6b5179d843660f6b3d667f8f0259f35?rik=BmIV4uRzaY87Yw&pid=ImgRaw&r=0","vert":"https://www.espace-des-marques.com/media/cache/shop_product_original/71/e5/82f3ef2595a8eb827a2a7848e8c6.jpg","trellis":"https://th.bing.com/th/id/R.d0408dac0c44a67f1a70b8bc2b9490af?rik=CF%2fNVP9J9suDqw&pid=ImgRaw&r=0"}'>
+                    <img src="https://m.media-amazon.com/images/I/81s2ofLN6XL._AC_SL1500_.jpg" alt="Chaco Z/1 Classic">
+                    <span class="tag">Nouveau</span>
+                    <h3>Crocs</h3>
+                    <p class="price">13,72€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="sandal" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="sandal">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="accessory" class="section accessory">
+            <div class="section-title">
+                <h2>Accessoires</h2>
+                <p>Découvrez notre collection d'accessoires pour compléter votre style!</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card" data-category="accessories" data-price="7.622" data-discount="0" data-colors="Noir:#111111, Blanc:#ecf0f1" data-color-stock="Noir:130, Blanc:120" data-images='{"noir":"https://cdn2.basket4ballers.com/96457-thickbox_default/nike-shooter-sleeve-nba-20-n1002041010.jpg","blanc":"https://tse2.mm.bing.net/th/id/OIP.irQaBTdCmCx5bneUqtVoMAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://cdn2.basket4ballers.com/96457-thickbox_default/nike-shooter-sleeve-nba-20-n1002041010.jpg" alt="Chaussettes">
+                    <span class="tag">Nouveau</span>
+                    <h3>Coudière</h3>
+                    <p class="price">7,62€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="accessories" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="accessories">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessories" data-price="7.622" data-discount="0" data-colors="Noir:#111111, Blanc:#ecf0f1" data-color-stock="Noir:300, Blanc:120" data-images='{"noir":"https://www.bshopbasketball.fr/76387-thickbox_default/genouillere-de-protection-gamepatch-noires.jpg","blanc":"https://www.bshopbasketball.fr/76393-thickbox_default/genouillere-de-protection-gamepatch-blanches.jpg"}'>
+                    <img src="https://www.bshopbasketball.fr/76387-thickbox_default/genouillere-de-protection-gamepatch-noires.jpg" alt="Casquette">
+                    <span class="tag">Nouveau</span>
+                    <h3>Jambière</h3>
+                    <p class="price">7,62€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="accessories" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="accessories">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessories" data-price="7.622" data-discount="0" data-colors="Noir:#111111, Blanc:#ecf0f1" data-color-stock="Noir:300, Blanc:125" data-images='{"noir":"https://tse3.mm.bing.net/th/id/OIP.XrkkKu0rqZt2kXPJvSWFoQHaHC?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://tse4.mm.bing.net/th/id/OIP.CUPRRagsewtID5WvEgcvJQHaHt?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.XrkkKu0rqZt2kXPJvSWFoQHaHC?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sac à dos">
+                    <span class="tag">Nouveau</span>
+                    <h3>Bracelet de Poignet</h3>
+                    <p class="price">7,62€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="accessories" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="accessories">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessories" data-price="7.622" data-discount="0" data-colors="Noir:#111111, Blanc:#ecf0f1" data-color-stock="Noir:350, Blanc:120" data-images='{"noir":"https://media.s-bol.com/3Vz4DB9EZZpR/yP7PMw/1200x903.jpg","blanc":"https://m.media-amazon.com/images/I/41MY+Dlec3L._AC_SL1000_.jpg"}'>
+                    <img src="https://media.s-bol.com/3Vz4DB9EZZpR/yP7PMw/1200x903.jpg" alt="Lunettes de soleil">
+                    <span class="tag">Nouveau</span>
+                    <h3>Anti Plis Chaussures</h3>
+                    <p class="price">7,62€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="accessories" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="accessories">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="dressing" class="section dressing">
+            <div class="section-title">
+                <h2>Vêtements</h2>
+                <p>Découvrez notre collection de vêtements divers (Disponibles en friperie)!</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card" data-category="dressings" data-price="3.811" data-discount="0" data-colors="Rouge:#dc2743, Noir:#111111, Blanc:#ecf0f1" data-color-stock="Rouge:150, Noir:300, Blanc:120" data-images='{"rouge":"https://5.imimg.com/data5/SELLER/Default/2022/10/VB/GU/IU/8594554/men-designer-polo-t-shirts-1000x1000.jpg","bleu":"https://tse4.mm.bing.net/th/id/OIP.3EHGx2YNbjbg6bM0GqgDaAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://tse1.mm.bing.net/th/id/OIP.NJ13JfBzENHUis25EDbp9AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://tse4.mm.bing.net/th/id/OIP.VPSkZouuQPxD5xdCabmJngHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.NJ13JfBzENHUis25EDbp9AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chaussettes">
+                    <span class="tag">Nouveau</span>
+                    <h3>T-Shirt</h3>
+                    <p class="price">3,81€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="dressing" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="dressings">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="dressings" data-price="3.811" data-discount="0" data-colors="Rouge:#dc2743, Bleu:#1877f2, Noir:#111111, Blanc:#ecf0f1, Violet:#4d0ea0, Orange:#e74c3c" data-color-stock="Rouge:250, Bleu:150, Noir:300, Blanc:120, Violet:100, Orange:100" data-images='{"rouge":"https://www.cdiscount.com/pdt2/1/3/9/1/700x700/mp62651139/rw/ensemble-basket-ball-homme-maillot-et-short-veteme.jpg","bleu":"https://www.cdiscount.com/pdt2/6/6/8/1/550x550/mp62816668/rw/vetement-basket-ball-homme-ensemble-maillot-et-sho.jpg","noir":"https://www.cdiscount.com/pdt2/5/1/3/1/700x700/mp113540513/rw/tenue-basket-enfant-2-pieces-ensemble-basket-enfan.jpg","blanc":"https://www.cdiscount.com/pdt2/2/3/6/1/700x700/mp66057236/rw/enfant-garcon-fille-ensemble-maillot-basketball-d.jpg","violet":"https://th.bing.com/th/id/OIP.7QgydRcvlvl3YtI4oQiVdQHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3","orange":"https://tse2.mm.bing.net/th/id/OIP.UiLdhHe19LhTD1UhhfZxEAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://www.cdiscount.com/pdt2/1/3/9/1/700x700/mp62651139/rw/ensemble-basket-ball-homme-maillot-et-short-veteme.jpg" alt="Casquette">
+                    <span class="tag">Nouveau</span>
+                    <h3>Tenues de BasketBall</h3>
+                    <p class="price">3,81€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="dressings" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="dressings">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="dressings" data-price="3.811" data-discount="0" data-colors="Rouge:#dc2743, Bleu:#1877f2, Noir:#111111, Blanc:#ecf0f1, Orange:#e74c3c, Vert:#ecf0f1, Jaune:#ecf0f1, Rose:#e74c3c" data-color-stock="Rouge:150, Bleu:100, Noir:130, Blanc:120, Orange:100, Vert:110, Jaune:140, Rose:10" data-images='{"rouge":"https://images.coinafrique.com/2749410_uploaded_image1_1604926635.jpg","bleu":"https://tse2.mm.bing.net/th/id/OIP.hQbsSDtz2VBtxtuaBKLBRQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://tse1.mm.bing.net/th/id/OIP.bqDue-Pd7Pmmv26LpYZ2QgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"https://tse3.mm.bing.net/th/id/OIP.kS0hNcza0lF8HI1UjqyzBgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","orange":"https://thumblr.uniid.it/product/381183/9485d45cfcda.jpg?width=2048&format=webp&q=75","vert":"https://tse3.mm.bing.net/th/id/OIP.mxgijMcrhjPLkJB_havAGQHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3","jaune":"https://tse2.mm.bing.net/th/id/OIP.VualgO4etrcUtpwvr8ihnAHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3","rose":"https://tse1.mm.bing.net/th/id/OIP.DAukP7mKfx7PMw6Ovff54gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"}'>
+                    <img src="https://images.coinafrique.com/2749410_uploaded_image1_1604926635.jpg" alt="Sac à dos">
+                    <span class="tag">Nouveau</span>
+                    <h3>Tenues de FootBall</h3>
+                    <p class="price">3,81€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="dressings" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="dressings">Ajouter au panier</button>
+                    </div>
+                </article>
+                <article class="product-card" data-category="dressings" data-price="3.811" data-discount="0" data-colors="Rouge:#dc2743, Noir:#111111, Blanc:#ecf0f1, Trellis:#012412, Vert:#0b941d" data-color-stock="Rouge:150, Bleu:180, Noir:230, Blanc:12, Trellis:10, Vert:190" data-images='{"rouge":"https://tse4.mm.bing.net/th/id/OIP.VYYxfC496k5jcvAIVSaNIQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","bleu":"https://tse4.mm.bing.net/th/id/OIP.gJoqpZCII1WZMCQwBLN3wgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3","noir":"https://tse3.mm.bing.net/th/id/OIP.-rhStZhkVH5TmUF-y5_9PgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","blanc":"","trellis":"https://tse3.mm.bing.net/th/id/OIP.rMmrhy1vC6Xik7-cj7T60gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3","vert":"https://www.cdiscount.com/pdt2/5/7/9/1/700x700/mp73726579/rw/bermuda-homme-cargo-en-coton-jambe-droite-couleur.jpg"}'>
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.-rhStZhkVH5TmUF-y5_9PgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Lunettes de soleil">
+                    <span class="tag">Nouveau</span>
+                    <h3>Shorts</h3>
+                    <p class="price">3,81€</p>
+                    <div class="card-actions">
+                        <button class="btn btn-ghost wish-btn" data-wish="accessories" title="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-cart="accessories">Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="section-title">
+                <h2>À propos de Sneakers Pro</h2>
+                <p>En savoir plus sur la boutique</p>
+            </div>
+            <div class="about-wrap">
+                <article class="about-card about-intro">
+                    <h3>Qui sommes-nous?</h3>
+                    <p>Sneakers Pro est une boutique spécialisée dans les chaussures de toutes sortes et les dernières tendances en terme d'accessoires. Nous fournissons des produits de qualité à des prix compétitifs.</p>
+                    <h3>Notre mission</h3>
+                    <p>Notre mission est de d'offrir à tout client désireux de se sentir à l'aise et à la page des dernières tendances, des produits de qualité à des prix compétitifs, tout en offrant un service client exceptionnel.</p>
+                    <div class="about-stats">
+                        <div>
+                            <strong>1000+</strong>
+                            <span>Produits disponibles en boutique</span>
+                        </div>
+                        <div>
+                            <strong>99%</strong>
+                            <span>De satisfaction client en 5 ans</span>
+                        </div>
+                    </div>
+                </article>
+                <div class="about-highlights">
+                    <article class="about-card">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h3>Livraison rapide</h3>
+                        <p>Nos commandes sont expédiées rapidement. La livraison est gratuite pour les commandes supérieures à 100€.</p>
+                    </article>
+                    <article class="about-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Produits authentiques et de qualité</h3>
+                        <p>Les produits proposés sont 100% authentiques et de la plus haute qualité.</p>
+                    </article>
+                    <article class="about-card">
+                        <i class="fas fa-headset"></i>
+                        <h3>Service client</h3>
+                        <p>Toujours à l'écoute de notre clientelle.</p>
+                    </article>
+                    <article class="about-card">
+                        <i class="fas fa-award"></i>
+                        <h3>Garantie satisfaction</h3>
+                        <p>Nous nous engageons à vous satisfaire ou à vous rembourser en cas de dissatisfaction.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-title">
+                <h2>Contactez-nous</h2>
+                <p>Nous sommes là pour vous aider! Contactez-nous pour toute question ou préoccupation.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sodogaderrick5@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" style="color: #cc2366"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Kégue, Lomé, Togo</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp" style="color: #e4ebe6; border-radius: 10px; background: #25D366;"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+228 93 82 66 38</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" name="name" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                    <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+                    <input type="file" id="imageUpload" accept="image/*" multiple style="display: none;">
+                    <label for="imageUpload" class="upload-floating-btn" title="Ajouter une photo">
+                        <i class="fas fa-camera"></i>
+                    </label>
+                    <div class="image-preview" id="imagePreview"></div>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="mailto:sodogaderrick@gmail.com?subject=Demande%20de%20contact%20depuis%20le%20site%20web&body=Bonjour%20l'équipe%20de%20Sneakers%20Pro,%0A%0AJe%20souhaiterais%20vous%20contacter%20pour%20la%20raison%20suivante:%0A[Votre message ici]%0A%0AMerci!" target="_blank" class="btn btn-primary" style="flex: 1; text-align: center; background: linear-gradient(180deg, #72efff, #008bcc);">
+                            <i class="far fa-envelope" style="color: azure;"></i> Envoyer un Email
+                        </a>
+                        <a href="https://wa.me/22893826638" target="_blank" rel="noopener" class="btn btn-secondary" style="flex: 1; background: linear-gradient(180deg, #08fd59, #15ac4c); text-align: center; text-decoration: none;">
+                            <i class="fab fa-whatsapp"></i> Envoyer par WhatsApp
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+
+    <footer>
+        <p>&copy; 2025 E-shop. Tous droits réservés.</p>
+        <div class="social-links">
+            <a href="https://facebook.com/Sneakers Pro" target="_blank" rel="noopener" class="social-btn facebook" aria-label="Facebook" >
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://instagram.com/sneakers_pro_228" target="_blank" rel="noopener" class="social-btn instagram" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com/@sneakers_pro_228?_r=1&_t=ZM-92AOvQek3Sd" target="_blank" rel="noopener" class="social-btn tiktok" aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/22893826638" target="_blank" rel="noopener" class="social-btn whatsapp" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+        <div class="footer-links">
+            <a href="#shop">Boutique</a>
+            <a href="#about">À propos</a>
+            <a href="#contact">Contact</a>
+        </div>
+        
+    </footer>
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Cart drawer">
+        <div class="drawer-head">
+            <h3>Votre panier</h3>
+            <button class="drawer-close" id="drawerClose" aria-label="Cart drawer">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="drawer-foot">
+            <p>Total: <strong id="cartTotal">0.00€</strong></p>
+            <button class="btn btn-primary" id="checkoutBtn">Procéder au paiement</button>
+        </div>
+    </aside>
+    <div class="quick-view-modal" id="quickViewModal" aria-hidden="true">
+        <div class="quick-view-card">
+            <button class="qv-close" id="qvClose" aria-label="Close quick view">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="qvImage" src="" alt="Produit en aperçu">
+            <h3 id="qvTitle"></h3>
+            <p id="qvMeta"></p>
+            <p id="qvPrice" class="price"></p>
+            <p id="qvStock" class="stock-status"></p>
+            <div class="stars" id="qvRating"></div>
+            <button class="btn btn-secondary" id="qvAddBtn">Ajouter au panier</button>
+        </div>
+    </div>
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajouté au panier!</span>
+    </div>
+    <button class="to-top" id="toTopBtn" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <aside class="wishlist-drawer" id="wishlistDrawer" aria-label="Wishlist drawer">
+        <div class="drawer-head">
+            <h3><i class="fas fa-heart" style="color: red;"></i> Mes favoris</h3>
+            <button class="drawer-close" id="wishlistClose" aria-label="Close wishlist">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="wishlist-items" id="wishlistItems"></div>
+        <div class="wishlist-empty" id="wishlistEmpty" style="display: none;">
+            <i class="far fa-heart" style="font-size: 3rem; opacity: 0.3; margin-bottom: 15px;"></i>
+            <p>Votre liste de favoris est vide</p>
+            <p style="font-size: 0.85rem; opacity: 0.7;">Cliquez sur <i class="far fa-heart"></i> pour ajouter des produits</p>
+        </div>
+        
+    </aside>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
